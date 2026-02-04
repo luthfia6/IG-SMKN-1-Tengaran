@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PROFIL */
+.profile-header {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+.stats div {
+    text-align: center;
+}
+
+.stats span {
+    font-size: 14px;
+    color: gray;
+}
+
+.bio {
+    font-size: 14px;
+}
+
+/* TOMBOL AKSI */
+.action-btn {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.action-btn button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.follow {
+    background: #0095f6;
+    color: white;
+}
+
+.message {
+    background: #efefef;
+}
+
+.icon-btn {
+    width: 40px;
+    background: #efefef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* MENU TAB */
+.menu-tab {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.menu-tab div {
+    padding: 12px;
+    font-size: 18px;
+    color: gray;
+    cursor: pointer;
+}
+
+.menu-tab .active {
+    color: black;
+    border-bottom: 2px solid black;
+}
+
+/* POSTINGAN */
+.posts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.posts img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    animation: zoom 0.3s;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 35px;
+    color: white;
+    cursor: pointer;
+}
+
+@keyframes zoom {
+    from { transform: scale(0.6); }
+    to { transform: scale(1); }
+}
